@@ -1,0 +1,73 @@
+body {
+    font-family: Arial, sans-serif;
+    max-width: 600px;
+    margin: 30px auto;
+    padding: 20px;
+    background: linear-gradient(135deg, #a35196, #df6f6f);
+    border-radius: 8px;
+}
+
+h2,
+h3 {
+    text-align: center;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+    padding: 8px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+}
+
+button {
+    padding: 10px;
+    background: #be9d08;
+    border: none;
+    color: white;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #0d8b1d;
+}
+
+#message {
+    color: red;
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+.event-card {
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 0 6px rgba(0, 0, 0, 0.2);
+    margin-bottom: 15px;
+}
+
+.event-card.upcoming {
+    border-left: 6px solid #007bff;
+}
+
+.event-card.previous {
+    border-left: 6px solid #6c757d;
+    opacity: 0.7;
+}
+
+.event-card.ongoing {
+    border-left: 6px solid #28a745;
+}
+
+#logout-btn {
+    background: #32076b;
+    margin-top: 15px;
+}
